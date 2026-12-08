@@ -3,9 +3,9 @@
 This is a debian base image with an entrypoint and some common dependencies
 already set up. Currently the following tags/versions are available:
 
-- Trixie: `trixie`, `testing`
-- Bookworm: `bookworm`, `stable`, `latest`
-- Bullseye: `bullseye`, `oldstable`
+- Forky: `forky`, `testing`
+- Trixie: `trixie`, `stable`, `latest`
+- Bookworm: `bookworm`, `oldstable`
 
 Note that the `testing`, `stable`, `latest` and `oldstable` labels may at any
 time change to a newer distribution. If you want to ensure that your images use

@@ -8,13 +8,13 @@ jobs:
     strategy:
       matrix:
         include:
-          - version: trixie
+          - version: forky
             latest: false
             alt: testing
-          - version: bookworm
+          - version: trixie
             latest: true
             alt: stable
-          - version: bullseye
+          - version: bookworm
             latest: false
             alt: oldstable
     runs-on: ubuntu-latest
